@@ -111,6 +111,7 @@ MauvilleCity_EventScript_BattleWallyPrompt::
 	case DIR_EAST, MauvilleCity_EventScript_WallyAndUncleExitEast
 	end
 
+
 MauvilleCity_EventScript_WallyAndUncleExitNorth::
 	applymovement LOCALID_PLAYER, MauvilleCity_Movement_PlayerWatchWallyExitNorth1
 	applymovement LOCALID_MAUVILLE_WALLY, MauvilleCity_Movement_WallyExitNorth1
@@ -209,6 +210,7 @@ MauvilleCity_EventScript_BattleWally::
 	waitmovement 0
 	msgbox MauvilleCity_Text_UncleNoNeedToBeDown, MSGBOX_DEFAULT
 	return
+
 
 MauvilleCity_EventScript_DeclineWallyBattle::
 	setflag FLAG_DECLINED_WALLY_BATTLE_MAUVILLE
